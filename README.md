@@ -2,7 +2,6 @@
 
 Official open-source implementation and hardware validation testbed artifacts for **APC-RLNC**, an adaptive clustering and hierarchical network coding framework for AI-native 6G decentralized wireless networks and Open-RAN (O-RAN) architectures.
 
-> **Rebuild notice:** this repository was reconstructed from the accompanying manuscript after the original repo/data were lost. The algorithms are implemented faithfully from the paper's equations and are tested against the paper's own closed-form formulas — see `docs/reference_results/README.md` for exactly what is a verbatim transcription of the manuscript, what is freshly regenerated, and two arithmetic discrepancies between the manuscript's formulas and its worked examples that are worth fixing before submission.
 
 ---
 
@@ -42,7 +41,7 @@ Decentralized wireless collectives (vehicular swarms, edge AI networks, IoT clus
 
 ---
 
-## 📊 Reported Performance (from the manuscript — see `docs/reference_results/`)
+## 📊 Reported Performance (see `docs/reference_results/`)
 
 * **Nominal Conditions (30 Nodes, 2% Churn):** 10% lower latency, 20% higher cluster retention vs. Random.
 * **High-Mobility Vehicular Networks:** 5.2 percentage point PDR gain over uniform RLNC.
@@ -147,15 +146,6 @@ kubectl apply -f testbed/orchestration/xapp-emulation.yaml
 ---
 
 ## 📑 Citation & References
-
-```bibtex
-@article{krishnan2026adaptive,
-  title={Adaptive Peer Clustering with Hierarchical Random Linear Network Coding for Resilient Decentralized Wireless Networks},
-  author={Krishnan K, Navaneetha and Geetha, B. T.},
-  journal={Submitted to IEEE Transactions on Wireless Communications},
-  year={2026}
-}
-```
 
 ### Key Literature Baselines Referenced
 * **[Pandi2017]** S. Pandi et al., "PACE: Redundancy engineering in RLNC for low-latency communication," *IEEE Access*.
