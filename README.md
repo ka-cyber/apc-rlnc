@@ -124,16 +124,9 @@ Scalability: $O(N \log N)$ distributed runtime complexity; reconfiguration overh
 
  📑 Citation
 
-If you use this codebase or framework in your research, please cite the published manuscript:
+A citation will be added once the accompanying manuscript has completed peer review.
 
-```bibtex
-@article{krishnan2026apcrlnc,
-  title={Adaptive Peer Clustering with Hierarchical Random Linear Network Coding for Resilient Decentralized Wireless Networks},
-  author={Navaneetha Krishnan K and Harinisri V},
-  journal={IEEE Transactions on Wireless Communications},
-  year={2026}
-}
-```
+If you use this repository during the review period, please reference the repository URL or contact the authors for the latest manuscript version.
 
 ---
 
