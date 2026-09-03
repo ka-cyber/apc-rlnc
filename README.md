@@ -124,10 +124,12 @@ Scalability: $O(N \log N)$ distributed runtime complexity; reconfiguration overh
 
  📑 Citation
 
-A citation will be added once the accompanying manuscript has completed peer review.
 
-If you use this repository during the review period, please reference the repository URL or contact the authors for the latest manuscript version.
+If you use repository in your research, please cite:
 
+```
+https://arxiv.org/abs/2608.26040
+```
 ---
 
  📄 License
